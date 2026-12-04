@@ -4,23 +4,25 @@ Shieldon 官方公开下载仓库，提供桌面客户端、服务器部署包�
 
 ## 桌面客户端下载
 
-**Shieldon Desktop 0.2.7 · 预览版**
+**Shieldon Desktop 0.2.8 · 预览版**
 
 | 系统 | 安装包 |
 | --- | --- |
-| Windows x64 | [下载 Windows 安装器（EXE）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.7/shieldon-desktop-0.2.7-win32-x64-setup.exe) |
-| macOS Apple Silicon（M 系列芯片） | [下载 Mac 安装器（DMG）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.7/shieldon-desktop-0.2.7-darwin-arm64.dmg) |
-| macOS Intel | [下载 Mac 安装器（DMG）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.7/shieldon-desktop-0.2.7-darwin-x64.dmg) |
+| Windows x64 | [下载 Windows 安装器（EXE）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.8/shieldon-desktop-0.2.8-win32-x64-setup.exe) |
+| macOS Apple Silicon（M 系列芯片） | [下载 Mac 安装器（DMG）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.8/shieldon-desktop-0.2.8-darwin-arm64.dmg) |
+| macOS Intel | [下载 Mac 安装器（DMG）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.8/shieldon-desktop-0.2.8-darwin-x64.dmg) |
 
-[版本说明与 ZIP 下载](https://github.com/basilos-ai/shieldon-releases/releases/tag/desktop-v0.2.7) · [SHA-256 校验文件](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.7/desktop-SHA256SUMS)
+[版本说明与 ZIP 下载](https://github.com/basilos-ai/shieldon-releases/releases/tag/desktop-v0.2.8) · [SHA-256 校验文件](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.8/desktop-SHA256SUMS)
 
-macOS：打开 DMG，将 Shieldon Desktop 拖入 Applications 后启动。当前安装包未配置开发者签名和 Apple 公证，首次打开可能需要系统确认。连接前请将服务器升级到 Web/backend v0.8.11（支持客户端 0.1.3–0.2.7）；已有客户端可使用 Switch Endpoint 切换到新的服务器。Windows 0.1.2 及以上可通过应用内更新升级；0.1.0/0.1.1 用户需手动安装一次新版，之后可在 Settings → Software update 检查兼容更新。默认英语，支持日语和简体中文。未签名或 ad-hoc 签名的 macOS 客户端会提供“下载并手动安装”入口：下载对应芯片的 DMG，从托盘退出后替换 Applications 中的应用，保留用户数据。Windows 安装包未签名；macOS 未配置开发者签名或公证。
+macOS：打开 DMG，将 Shieldon Desktop 拖入 Applications 后启动。当前安装包未配置开发者签名和 Apple 公证，首次打开可能需要系统确认。连接前请将服务器升级到 Web/backend v0.8.12（支持客户端 0.1.3–0.2.8）；已有客户端可使用 Switch Endpoint 切换到新的服务器。Windows 0.1.2 及以上可通过应用内更新升级；0.1.0/0.1.1 用户需手动安装一次新版，之后可在 Settings → Software update 检查兼容更新。默认英语，支持日语和简体中文。未签名或 ad-hoc 签名的 macOS 客户端会提供“下载并手动安装”入口：下载对应芯片的 DMG，从托盘退出后替换 Applications 中的应用，保留用户数据。Windows 安装包未签名；macOS 未配置开发者签名或公证。
 
 ## 浏览器插件下载
 
-[下载 Shieldon Browser 0.2.7（ZIP）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.7/shieldon-browser-0.2.7.zip)
+[下载 ShieldON 0.2.8（ZIP）](https://github.com/basilos-ai/shieldon-releases/releases/download/desktop-v0.2.8/shieldon-browser-0.2.8.zip)
 
-需要 Desktop 0.2.7 与服务器 v0.8.11。将 ZIP 解压到固定目录，在 Chrome / Edge 扩展管理页开启开发者模式，选择“加载已解压的扩展程序”，再到客户端浏览器防护中配对。更新时替换固定目录中的文件，重新加载扩展并刷新网页；客户端显示实际运行版本后才算激活。此预览版需手动安装与更新，下载完成不代表已安装。
+需要 Desktop 0.2.8 与服务器 v0.8.12。将 ZIP 解压到固定目录，在 Chrome / Edge 扩展管理页开启开发者模式，选择“加载已解压的扩展程序”，再到客户端浏览器防护中配对。更新时替换固定目录中的文件，重新加载扩展并刷新网页；客户端显示实际运行版本后才算激活。此预览版需手动安装与更新，下载完成不代表已安装。
+
+插件名称为 **ShieldON**，描述为 **ShieldON Browser Plugin**。开发版插件名为 **ShieldON Dev**，与开发版客户端独立配对，扩展 ID、Native Messaging host 和桥接数据均与安装版隔离。开发版从源码构建，不使用上面的安装版 ZIP；同一网页只启用一个渠道，或使用独立浏览器配置文件。
 
 **[下载最新 Web / 服务器版本](https://github.com/basilos-ai/shieldon-releases/releases/latest)** · [查看所有版本](https://github.com/basilos-ai/shieldon-releases/releases)
 
