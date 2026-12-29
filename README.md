@@ -4,7 +4,7 @@ Shieldon 官方公开下载仓库，提供桌面客户端、服务器部署包�
 
 ## 桌面客户端下载
 
-**Shieldon Desktop 0.2.15 · 预发布版**
+**Shieldon Desktop 0.2.15 · 正式版**
 
 请先将服务器升级到 v0.8.31，再安装 0.2.15 客户端和浏览器插件。尚未升级服务器时，请继续使用[上一正式版 0.2.14](https://github.com/basilos-ai/shieldon-releases/releases/tag/desktop-v0.2.14)。
 
